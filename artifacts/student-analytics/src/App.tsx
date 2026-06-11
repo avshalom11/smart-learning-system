@@ -18,6 +18,7 @@ import Alerts from "@/pages/alerts";
 import Heatmap from "@/pages/heatmap";
 import Habits from "@/pages/habits";
 import Recommendations from "@/pages/recommendations";
+import Assignments from "@/pages/assignments";
 import { GraduationCap } from "lucide-react";
 
 const queryClient = new QueryClient({
@@ -56,6 +57,7 @@ function ProtectedShell() {
         <Route path="/habits" component={Habits} />
         <Route path="/recommendations" component={Recommendations} />
         <Route path="/alerts" component={Alerts} />
+        <Route path="/assignments" component={Assignments} />
         <Route component={NotFound} />
       </Switch>
     </Layout>

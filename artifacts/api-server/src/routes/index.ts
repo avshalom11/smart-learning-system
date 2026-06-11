@@ -12,6 +12,7 @@ import alertsRouter from "./alerts";
 import heatmapRouter from "./heatmap";
 import habitsRouter from "./habits";
 import recommendationsRouter from "./recommendations";
+import assignmentUploadsRouter from "./assignment-uploads";
 import { requireAuth } from "../lib/auth";
 
 const router: IRouter = Router();
@@ -52,6 +53,7 @@ for (const sub of [
   heatmapRouter,
   habitsRouter,
   recommendationsRouter,
+  assignmentUploadsRouter,
 ]) {
   sub.param("studentId", ownStudentParam);
 }
@@ -67,5 +69,6 @@ router.use(alertsRouter);
 router.use(heatmapRouter);
 router.use(habitsRouter);
 router.use(recommendationsRouter);
+router.use(assignmentUploadsRouter);
 
 export default router;
