@@ -335,37 +335,3 @@ export const recommendationsTable = pgTable(
     ),
   }),
 );
-
-// Assignments module (independent, additive).
-// Stores student-uploaded assignment files plus their metadata. Kept fully
-// SEPARATE from the existing academic `assignments`/`submissions` tables — this
-// module owns uploaded files and is the only place that reads/writes them, so
-// other modules (analytics, recommendations, risk alerts) stay untouched and
-// could in future consume this data only through the Assignments module's API.
-// The binary payload is stored as base64 text in `fileData` to keep the module
-// self-contained within the existing database (no external storage dependency).
-//   status: 'uploaded' (room for future lifecycle states without migrations).
-export const assignmentUploadsTable = pgTable(
-  "assignment_uploads",
-  {
-    id: serial("id").primaryKey(),
-    studentId: integer("student_id").notNull(),
-    courseId: integer("course_id"),
-    title: text("title").notNull(),
-    description: text("description").notNull().default(""),
-    fileName: text("file_name").notNull(),
-    contentType: text("content_type").notNull(),
-    fileSize: integer("file_size").notNull(),
-    fileData: text("file_data").notNull(),
-    status: text("status").notNull().default("uploaded"),
-    createdAt: timestamp("created_at", { withTimezone: true })
-      .notNull()
-      .defaultNow(),
-    updatedAt: timestamp("updated_at", { withTimezone: true })
-      .notNull()
-      .defaultNow(),
-  },
-  (t) => ({
-    studentIdx: index("assignment_uploads_student_idx").on(t.studentId),
-  }),
-);

@@ -1,1 +1,1 @@
-- [Codegen-bypass modules](codegen-bypass-module.md) — how to add a feature to student-analytics WITHOUT touching the shared OpenAPI/Orval contract every other feature imports.
+- [Recommendation vs alert dedup](recommendation-dedup.md) — collapsing same-content cards must be lifecycle-aware for recs (rank canonical, load existing first); risk-alert orphans cleaned via data, never a content filter.

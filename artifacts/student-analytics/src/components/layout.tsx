@@ -10,7 +10,6 @@ import {
   Grid3x3,
   Activity,
   Lightbulb,
-  FolderUp,
   GraduationCap as StudentIcon,
   LogOut,
 } from "lucide-react";
@@ -31,7 +30,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
     { href: "/habits", label: "Habit Tracking", icon: Activity },
     { href: "/recommendations", label: "Smart Recommendations", icon: Lightbulb },
     { href: "/alerts", label: "Risk Alerts", icon: ShieldAlert },
-    { href: "/assignments", label: "Assignments", icon: FolderUp },
   ];
 
   const displayName = user?.fullName ?? "Student";
