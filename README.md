@@ -2,7 +2,7 @@
 
 A full-stack web app that helps students track and improve their academic performance: grades, attendance, submissions, risk alerts, study habits and personalised recommendations.
 
-**Live demo:** _coming soon_
+**Live demo:** https://smart-learning-system-tau.vercel.app
 Demo account: `demo@student.com` / `123456` (or sign up – every new account gets sample data).
 
 ## Team project
