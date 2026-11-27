@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "pnpm install",
+  "buildCommand": "pnpm --filter @workspace/db run push && cd artifacts/api-server && node build-vercel.mjs && cd ../.. && PORT=3000 BASE_PATH=/ pnpm --filter @workspace/student-analytics run build",
+  "outputDirectory": "artifacts/student-analytics/dist/public",
+  "functions": {
+    "api/index.mjs": { "maxDuration": 30 }
+  },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
