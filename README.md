@@ -7,7 +7,7 @@ Demo account: `demo@student.com` / `123456` (or sign up – every new account ge
 
 ## Team project
 
-Built by a team of four Software Engineering students at **SCE – Shamoon College of Engineering** for the *IoT Project Management* course (May–June 2026), using Scrum sprints and user stories. Each member owned two features.
+Built by a team of four Software Engineering students at **SCE – Shamoon College of Engineering** for the *Project Management* course (May–June 2026), using Scrum sprints and user stories. Each member owned two features.
 
 **My features (Avshalom Yefet):**
 - **Risk Alerts** – an early-warning engine over grades, attendance and submissions: low grade, low attendance, declining grade trend, missing/late submissions and high-risk courses (composite risk score). Every alert carries a recommendation, with a persistent history (resolve / dismiss / reactivate), dashboard widget, filtering, sorting and pagination.
