@@ -41,7 +41,7 @@ function flattenZodError(err: z.ZodError): string {
   return err.issues[0]?.message ?? "Invalid request";
 }
 
-async function seedSampleAcademicData(studentId: number) {
+export async function seedSampleAcademicData(studentId: number) {
   const courses = await db.select().from(coursesTable);
   if (courses.length === 0) return;
 
